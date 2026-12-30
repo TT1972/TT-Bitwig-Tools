@@ -5,6 +5,7 @@ Small plugins and scripts for Bitwig Studio.
 | Folder | What | Version |
 | --- | --- | --- |
 | [shimmering-drop](shimmering-drop) | Effect (CLAP): random filter drops with echo and reverb | 0.6.2 |
+| [particle-reverb](particle-reverb) | Effect (CLAP): reverb made of grains with three modes, from pad to pitch chaos | 0.1.0 |
 | [lazer-stick](lazer-stick) | Instrument (CLAP): falling laser tones with an X/Y pad | 0.4.2 |
 | [bitwig-capture](bitwig-capture) | Note effect (CLAP) and controller script: put notes you just played into a clip afterwards. | 0.4.1 |
 
@@ -16,6 +17,7 @@ The plugins need Linux with `g++` and `g++-mingw-w64-x86-64`:
 
 ```
 shimmering-drop/source/build.sh
+particle-reverb/source/build.sh
 lazer-stick/source/build.sh
 bitwig-capture/source/build.sh
 ```
